@@ -1,88 +1,161 @@
 <!DOCTYPE html>
 <html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Recetas de Panadería</title>
-    <link rel="stylesheet" href="/style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&family=Lora:wght@400;600&display=swap" rel="stylesheet">
-</head>
-<body>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&family=Lora:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
     <div class="container">
-        <header>
-            <h1 class="main-title">Recetas de Panadería</h1>
-            <div class="hero-image-container">
-                <img src="https://images.unsplash.com/photo-1598373182133-52452f7691ef?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80" alt="Variedad de panes artesanales">
-            </div>
-        </header>
-        
-        <main>
-            <details class="recipe-accordion">
-                <summary class="recipe-title">Pan Casero</summary>
-                <div class="recipe-content">
-                    <div class="recipe-image">
-                        <img src="imagenes/pan casero.jpeg" alt="Pan casero rústico recién horneado">
-                    </div>
-                    <div class="recipe-text">
-                        <h3>Ingredientes</h3>
-                        <ul class="ingredients-list">
-                            <li>500g de harina 000</li>
-                            <li>10g de levadura seca</li>
-                            <li>200ml de agua tibia</li>
-                            <li>2 cucharadas de aceite</li>
-                            <li>1 cucharadita de sal</li>
-                        </ul>
-                        <h3>Pasos de Preparación</h3>
-                        <ol class="steps-list">
-                            <li>Poner todos los ingredientes en un bowl y mezclar.</li>
-                            <li>Amasar durante 10 minutos hasta que quede una masa homogénea y elástica.</li>
-                            <li>Dejar reposar la masa durante 1 hora en un lugar cálido, tapada con un paño.</li>
-                            <li>Precalentar el horno a 180°C. Darle forma al pan y hornear durante 45 minutos o hasta que esté dorado.</li>
-                        </ol>
-                    </div>
-                </div>
-            </details>
-
-            <details class="recipe-accordion">
-                <summary class="recipe-title">Pan Francés (Baguette)</summary>
-                <div class="recipe-content">
-                    <div class="recipe-image">
-                        <img src=imagenes/baguette.jpeg alt="Baguettes crujientes en una canasta">
-                    </div>
-                    <div class="recipe-text">
-                        <h3>Ingredientes</h3>
-                        <ul class="ingredients-list">
-                            <li>500g de harina 0000 (de fuerza)</li>
-                            <li>10g de sal</li>
-                            <li>10g de azúcar</li>
-                            <li>7g de levadura seca (o 20g de levadura fresca)</li>
-                            <li>300ml de agua tibia</li>
-                        </ul>
-                        <h3>Pasos de Preparación</h3>
-                        <ol class="steps-list">
-                            <li><strong>Activar la levadura:</strong> Mezclar la levadura con el agua tibia y el azúcar. Dejar reposar 10 minutos.</li>
-                            <li><strong>Formar la masa:</strong> En un bowl, mezclar la harina con la sal. Hacer un hueco en el centro y verter la mezcla de levadura. Integrar hasta formar una masa.</li>
-                            <li><strong>Amasar:</strong> Amasar por 15 minutos en una superficie enharinada.</li>
-                            <li><strong>Primer levado:</strong> Dejar reposar la masa en un bowl aceitado y tapado por 1.5 horas, o hasta que duplique su tamaño.</li>
-                            <li><strong>Formar las baguettes:</strong> Desgasificar la masa, dividirla en porciones y darles la forma alargada característica.</li>
-                            <li><strong>Segundo levado:</strong> Dejar reposar las baguettes formadas sobre una placa de horno por 30 minutos más. Hacerles cortes diagonales en la superficie.</li>
-                            <li><strong>Hornear:</strong> Precalentar el horno a 220°C (muy caliente). Colocar una bandeja con agua en la base del horno para generar vapor. Hornear por 20-25 minutos.</li>
-                            <li><strong>Enfriar:</strong> Dejar enfriar sobre una rejilla para que la base quede crujiente.</li>
-                        </ol>
-                    </div>
-                </div>
-            </details>
-        </main>
-    </div>
-    
-    <footer>
-        <div class="creator-credit">
-            <h4>Creado por José Alí Caseré</h4>
+      <header>
+        <h1 class="main-title">Recetas de Panadería</h1>
+        <div class="hero-image-container">
+          <img
+            src="https://images.unsplash.com/photo-1598373182133-52452f7691ef?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80"
+            alt="Variedad de panes artesanales"
+          />
         </div>
+      </header>
+
+      <main>
+        <details class="recipe-accordion">
+          <summary class="recipe-title">Pan Casero</summary>
+          <div class="recipe-content">
+            <div class="recipe-image">
+              <img
+                src="imagenes/pan casero.jpeg"
+                alt="Pan casero rústico recién horneado"
+              />
+            </div>
+            <div class="recipe-text">
+              <h3>Ingredientes</h3>
+              <ul class="ingredients-list">
+                <li>500g de harina 000</li>
+                <li>10g de levadura seca</li>
+                <li>200ml de agua tibia</li>
+                <li>2 cucharadas de aceite</li>
+                <li>1 cucharadita de sal</li>
+              </ul>
+              <h3>Pasos de Preparación</h3>
+              <ol class="steps-list">
+                <li>Poner todos los ingredientes en un bowl y mezclar.</li>
+                <li>
+                  Amasar durante 10 minutos hasta que quede una masa homogénea y
+                  elástica.
+                </li>
+                <li>
+                  Dejar reposar la masa durante 1 hora en un lugar cálido,
+                  tapada con un paño.
+                </li>
+                <li>
+                  Precalentar el horno a 180°C. Darle forma al pan y hornear
+                  durante 45 minutos o hasta que esté dorado.
+                </li>
+              </ol>
+            </div>
+          </div>
+        </details>
+
+        <details class="recipe-accordion">
+          <summary class="recipe-title">Pan Francés (Baguette)</summary>
+          <div class="recipe-content">
+            <div class="recipe-image">
+              <img src=imagenes/baguette.jpeg alt="Baguettes crujientes en una
+              canasta">
+            </div>
+            <div class="recipe-text">
+              <h3>Ingredientes</h3>
+              <ul class="ingredients-list">
+                <li>500g de harina 0000 (de fuerza)</li>
+                <li>10g de sal</li>
+                <li>10g de azúcar</li>
+                <li>7g de levadura seca (o 20g de levadura fresca)</li>
+                <li>300ml de agua tibia</li>
+              </ul>
+              <h3>Pasos de Preparación</h3>
+              <ol class="steps-list">
+                <li>
+                  <strong>Activar la levadura:</strong> Mezclar la levadura con
+                  el agua tibia y el azúcar. Dejar reposar 10 minutos.
+                </li>
+                <li>
+                  <strong>Formar la masa:</strong> En un bowl, mezclar la harina
+                  con la sal. Hacer un hueco en el centro y verter la mezcla de
+                  levadura. Integrar hasta formar una masa.
+                </li>
+                <li>
+                  <strong>Amasar:</strong> Amasar por 15 minutos en una
+                  superficie enharinada.
+                </li>
+                <li>
+                  <strong>Primer levado:</strong> Dejar reposar la masa en un
+                  bowl aceitado y tapado por 1.5 horas, o hasta que duplique su
+                  tamaño.
+                </li>
+                <li>
+                  <strong>Formar las baguettes:</strong> Desgasificar la masa,
+                  dividirla en porciones y darles la forma alargada
+                  característica.
+                </li>
+                <li>
+                  <strong>Segundo levado:</strong> Dejar reposar las baguettes
+                  formadas sobre una placa de horno por 30 minutos más. Hacerles
+                  cortes diagonales en la superficie.
+                </li>
+                <li>
+                  <strong>Hornear:</strong> Precalentar el horno a 220°C (muy
+                  caliente). Colocar una bandeja con agua en la base del horno
+                  para generar vapor. Hornear por 20-25 minutos.
+                </li>
+                <li>
+                  <strong>Enfriar:</strong> Dejar enfriar sobre una rejilla para
+                  que la base quede crujiente.
+                </li>
+              </ol>
+            </div>
+          </div>
+        </details>
+        <button class="agregar" onclick="abrirFormulario()">Agregar Receta</button>
+        <div id="formulario-receta" class="form-overlay" style="display: none">
+          <div class="form-container">
+            <h2>Agregar Nueva Receta</h2>
+            <label>Título:</label>
+            <input
+              type="text"
+              id="tituloReceta"
+              placeholder="Ej: Pan de Avena"
+            />
+
+            <label>URL de la imagen:</label>
+            <input type="text" id="imagenReceta" placeholder="https://..." />
+
+            <label>Ingredientes (uno por línea):</label>
+            <textarea id="ingredientesReceta" rows="5" placeholder="Ej: 500g de harina..."></textarea>
+
+            <label>Pasos de Preparación (uno por línea):</label>
+            <textarea id="preparacionReceta" rows="5" placeholder="Ej: Mezclar los ingredientes..."></textarea>
+            <div class="form-buttons">
+              <button onclick="guardarReceta()">Guardar</button>
+              <button onclick="cerrarFormulario()">Cancelar</button>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <footer>
+      <div class="creator-credit">
+        <h4>Creado por José Alí Caseré</h4>
+      </div>
     </footer>
 
     <script src="/index.js"></script>
-</body>
+  </body>
 </html>
